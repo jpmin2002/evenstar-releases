@@ -1,26 +1,34 @@
 # 나혼자 사라지기 억울해서
 
-**Android 4차 공개 베타 · 0.4.0**
+**Android 4차 공개 베타 · 0.4.1** · [웹에서 플레이](https://relic-journey-beta1.feelkr.chatgpt.site)
 
 저녁별 마을을 둘러보고, 던전에서 장비와 스킬을 조합해 보세요.
 
-## [베타 APK 다운로드](https://github.com/jpmin2002/evenstar-releases/releases/download/v0.4.0/Evenstar-0.4.0.apk)
+## [베타 APK 다운로드](https://github.com/jpmin2002/evenstar-releases/releases/download/v0.4.1/Evenstar-0.4.1.apk)
 
-Android 8.0 이상 · 약 516 MB · 다운로드에 GitHub 로그인 불필요
+Android 8.0 이상 · 약 625 MB · 다운로드에 GitHub 로그인 불필요
 
-[변경 사항과 파일 확인](https://github.com/jpmin2002/evenstar-releases/releases/tag/v0.4.0) · [버그 제보하기](https://github.com/jpmin2002/evenstar-releases/issues/new?title=%5BAndroid%200.4.0%5D%20&body=%23%23%23%20%EC%96%B4%EB%96%A4%20%EB%AC%B8%EC%A0%9C%EA%B0%80%20%EC%9E%88%EC%97%88%EB%82%98%EC%9A%94%3F%0A%0A%0A%23%23%23%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%ED%95%98%EB%A9%B4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%9C%EC%83%9D%ED%95%98%EB%82%98%EC%9A%94%3F%0A1.%20%0A2.%20%0A%0A%23%23%23%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%99%98%EA%B2%BD%0A-%20%EA%B8%B0%EA%B8%B0%20%EB%AA%A8%EB%8D%B8%EA%B3%BC%20Android%20%EB%B2%84%EC%A0%84%0A-%20%EB%B0%9C%EC%83%9D%20%EC%9E%A5%EC%86%8C%EC%99%80%20%EC%A7%81%EC%97%85%0A-%20%EA%B7%B8%EB%9E%98%ED%94%BD%20%ED%92%88%EC%A7%88%EA%B3%BC%20FPS%20%EC%A0%9C%ED%95%9C%0A-%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%EC%8B%9C%EA%B0%84%EA%B3%BC%20%EB%B0%9C%EC%83%9D%20%EB%B9%88%EB%8F%84%0A%0A%3C!--%20%EC%84%A0%ED%83%9D%20%EC%82%AC%ED%95%AD%EC%9E%85%EB%8B%88%EB%8B%A4.%20%EC%84%B1%EB%8A%A5%20%EB%AC%B8%EC%A0%9C%EB%9D%BC%EB%A9%B4%20%ED%99%94%EB%A9%B4%EC%97%90%20%ED%91%9C%EC%8B%9C%EB%90%9C%20FPS%EB%A5%BC%20%EC%95%8C%EB%A0%A4%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20%EA%B3%B5%EA%B0%9C%20%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%9D%B4%EB%AF%80%EB%A1%9C%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%99%80%20%EA%B3%84%EC%A0%95%20%EC%A0%95%EB%B3%B4%EB%8A%94%20%EC%A7%80%EC%9B%8C%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20--%3E)
+[변경 사항과 파일 확인](https://github.com/jpmin2002/evenstar-releases/releases/tag/v0.4.1) · [버그 제보하기](https://github.com/jpmin2002/evenstar-releases/issues/new?title=%5BAndroid%200.4.1%5D%20&body=%23%23%23%20%EC%96%B4%EB%96%A4%20%EB%AC%B8%EC%A0%9C%EA%B0%80%20%EC%9E%88%EC%97%88%EB%82%98%EC%9A%94%3F%0A%0A%0A%23%23%23%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%ED%95%98%EB%A9%B4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%9C%EC%83%9D%ED%95%98%EB%82%98%EC%9A%94%3F%0A1.%20%0A2.%20%0A%0A%23%23%23%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%99%98%EA%B2%BD%0A-%20%EA%B8%B0%EA%B8%B0%20%EB%AA%A8%EB%8D%B8%EA%B3%BC%20Android%20%EB%B2%84%EC%A0%84%0A-%20%EB%B0%9C%EC%83%9D%20%EC%9E%A5%EC%86%8C%EC%99%80%20%EC%A7%81%EC%97%85%0A-%20%EA%B7%B8%EB%9E%98%ED%94%BD%20%ED%92%88%EC%A7%88%EA%B3%BC%20FPS%20%EC%A0%9C%ED%95%9C%0A-%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%EC%8B%9C%EA%B0%84%EA%B3%BC%20%EB%B0%9C%EC%83%9D%20%EB%B9%88%EB%8F%84%0A%0A%3C!--%20%EC%84%A0%ED%83%9D%20%EC%82%AC%ED%95%AD%EC%9E%85%EB%8B%88%EB%8B%A4.%20%EC%84%B1%EB%8A%A5%20%EB%AC%B8%EC%A0%9C%EB%9D%BC%EB%A9%B4%20%ED%99%94%EB%A9%B4%EC%97%90%20%ED%91%9C%EC%8B%9C%EB%90%9C%20FPS%EB%A5%BC%20%EC%95%8C%EB%A0%A4%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20%EA%B3%B5%EA%B0%9C%20%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%9D%B4%EB%AF%80%EB%A1%9C%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%99%80%20%EA%B3%84%EC%A0%95%20%EC%A0%95%EB%B3%B4%EB%8A%94%20%EC%A7%80%EC%9B%8C%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20--%3E)
 
 ### 설치와 이어하기
 
-- **처음이라면** 휴대폰에서 내려받은 `Evenstar-0.4.0.apk`를 열어 설치하고 타이틀에서 **게임 시작**을 누르세요.
+- **처음이라면** 휴대폰에서 내려받은 `Evenstar-0.4.1.apk`를 열어 설치하고 타이틀에서 **게임 시작**을 누르세요.
 - **기존 베타를 사용 중이라면** 기존 앱을 지우지 말고 APK를 열어 **업데이트**를 선택하세요. 설치 후 기존 캐릭터를 선택해 이어갈 수 있습니다.
 - **0.3.7 캐릭터**는 타이틀의 **0.3.7 기록**에서 이어갈 수 있습니다.
 
-진행 기록은 기기에 저장됩니다. 웹 베타와 동기화되지 않으며 앱을 삭제하면 저장 기록이 사라질 수 있습니다.
+0.4.1은 APK를 한 번 직접 설치해 주세요. 이후 앱 시작 시 게임 콘텐츠의 서명을 확인하고 변경된 파일을 받습니다. 오프라인에서는 기기에 저장된 버전으로 시작합니다.
 
-### 4차 베타에서 달라진 점
+### Android 계정과 저장
 
-- **0.4.0 APK를 직접 설치해 주세요.** 이번 버전은 오프라인으로 실행되며 자동 패치와 Google 로그인은 지원하지 않습니다.
+타이틀에서 **계정 연결 → Google 계정으로 로그인**을 선택하거나 게스트로 계속 플레이하세요. 계정 슬롯이 비어 있으면 **게스트 기록 복사**로 기존 캐릭터를 가져올 수 있습니다. 원본은 기기에 남습니다.
+
+**내 계정 → 클라우드에 저장**으로 캐릭터 6칸을 한꺼번에 수동 백업합니다. 다른 기기에서는 같은 계정으로 로그인하고 **백업 불러오기**에서 저장 시각을 확인한 뒤 복원하세요. 복원하면 해당 계정의 기기 기록 6칸이 교체됩니다. 웹 기록과 앱 기록은 분리되며 자동 동기화되지 않습니다. 0.3.7 별도 기록과 기기 설정은 백업에서 제외됩니다.
+
+### 0.4.1 업데이트
+
+- 저녁별 마을의 원곡은 그대로 두고 달맞이 수목촌, 잿불 교역소, 서리종 피난처, 잔향 정거장에 전용 음악을 추가했습니다. 여행 수첩에서 거점판과 주민을 찾아갈 수 있습니다.
+- ACT 1~5 일반 던전 25곳에 3D 지형과 8방향 몬스터를 적용했습니다. 기술을 짧게 누르면 자동 조준하고 길게 누르거나 드래그하면 직접 조준합니다.
+- 주간 레이드는 혼자 또는 한 화면에서 두 명이 함께 즐길 수 있습니다. 도전 횟수는 입장할 때 차감합니다. 보상으로 전설·신화 장비를 제작할 수 있습니다.
 - 다섯 마을에서 금빛 Q가 보이는 주민과 대화하고 현장을 조사하세요. 마을의 책에서 본편 목표와 선택 의뢰 35개를 확인할 수 있습니다.
 - 레벨 1 캐릭터는 직업 무기 한 자루로 시작합니다. 첫 거점에서 스킬을 선택하고 1-1과 1-2를 처음 클리어하면 갑옷과 신발을 차례로 받습니다. 마지막 증원까지 처치하면 자동으로 정산됩니다.
 - 장비 착용과 스킬 연출을 개선했습니다. 시즌 1 종장에서는 캐릭터의 직업에 맞는 엔딩 영상이 재생됩니다.
@@ -32,4 +40,4 @@ Android 8.0 이상 · 약 516 MB · 다운로드에 GitHub 로그인 불필요
 
 기본 설정은 **균형 · 60 FPS · 해상도 85%**입니다. **설정 → 그래픽 → FPS 표시**를 켜면 현재 FPS와 평균 FPS를 볼 수 있습니다.
 
-[버그 제보하기](https://github.com/jpmin2002/evenstar-releases/issues/new?title=%5BAndroid%200.4.0%5D%20&body=%23%23%23%20%EC%96%B4%EB%96%A4%20%EB%AC%B8%EC%A0%9C%EA%B0%80%20%EC%9E%88%EC%97%88%EB%82%98%EC%9A%94%3F%0A%0A%0A%23%23%23%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%ED%95%98%EB%A9%B4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%9C%EC%83%9D%ED%95%98%EB%82%98%EC%9A%94%3F%0A1.%20%0A2.%20%0A%0A%23%23%23%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%99%98%EA%B2%BD%0A-%20%EA%B8%B0%EA%B8%B0%20%EB%AA%A8%EB%8D%B8%EA%B3%BC%20Android%20%EB%B2%84%EC%A0%84%0A-%20%EB%B0%9C%EC%83%9D%20%EC%9E%A5%EC%86%8C%EC%99%80%20%EC%A7%81%EC%97%85%0A-%20%EA%B7%B8%EB%9E%98%ED%94%BD%20%ED%92%88%EC%A7%88%EA%B3%BC%20FPS%20%EC%A0%9C%ED%95%9C%0A-%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%EC%8B%9C%EA%B0%84%EA%B3%BC%20%EB%B0%9C%EC%83%9D%20%EB%B9%88%EB%8F%84%0A%0A%3C!--%20%EC%84%A0%ED%83%9D%20%EC%82%AC%ED%95%AD%EC%9E%85%EB%8B%88%EB%8B%A4.%20%EC%84%B1%EB%8A%A5%20%EB%AC%B8%EC%A0%9C%EB%9D%BC%EB%A9%B4%20%ED%99%94%EB%A9%B4%EC%97%90%20%ED%91%9C%EC%8B%9C%EB%90%9C%20FPS%EB%A5%BC%20%EC%95%8C%EB%A0%A4%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20%EA%B3%B5%EA%B0%9C%20%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%9D%B4%EB%AF%80%EB%A1%9C%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%99%80%20%EA%B3%84%EC%A0%95%20%EC%A0%95%EB%B3%B4%EB%8A%94%20%EC%A7%80%EC%9B%8C%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20--%3E)를 누르고 GitHub에 로그인하면 제보 양식이 열립니다. 기기 모델과 문제가 생긴 장소, 직전에 한 행동을 적어 주세요. 제보는 공개되므로 스크린샷에 개인정보가 보이지 않는지 확인해 주세요.
+[버그 제보하기](https://github.com/jpmin2002/evenstar-releases/issues/new?title=%5BAndroid%200.4.1%5D%20&body=%23%23%23%20%EC%96%B4%EB%96%A4%20%EB%AC%B8%EC%A0%9C%EA%B0%80%20%EC%9E%88%EC%97%88%EB%82%98%EC%9A%94%3F%0A%0A%0A%23%23%23%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%ED%95%98%EB%A9%B4%20%EB%8B%A4%EC%8B%9C%20%EB%B0%9C%EC%83%9D%ED%95%98%EB%82%98%EC%9A%94%3F%0A1.%20%0A2.%20%0A%0A%23%23%23%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%99%98%EA%B2%BD%0A-%20%EA%B8%B0%EA%B8%B0%20%EB%AA%A8%EB%8D%B8%EA%B3%BC%20Android%20%EB%B2%84%EC%A0%84%0A-%20%EB%B0%9C%EC%83%9D%20%EC%9E%A5%EC%86%8C%EC%99%80%20%EC%A7%81%EC%97%85%0A-%20%EA%B7%B8%EB%9E%98%ED%94%BD%20%ED%92%88%EC%A7%88%EA%B3%BC%20FPS%20%EC%A0%9C%ED%95%9C%0A-%20%ED%94%8C%EB%A0%88%EC%9D%B4%20%EC%8B%9C%EA%B0%84%EA%B3%BC%20%EB%B0%9C%EC%83%9D%20%EB%B9%88%EB%8F%84%0A%0A%3C!--%20%EC%84%A0%ED%83%9D%20%EC%82%AC%ED%95%AD%EC%9E%85%EB%8B%88%EB%8B%A4.%20%EC%84%B1%EB%8A%A5%20%EB%AC%B8%EC%A0%9C%EB%9D%BC%EB%A9%B4%20%ED%99%94%EB%A9%B4%EC%97%90%20%ED%91%9C%EC%8B%9C%EB%90%9C%20FPS%EB%A5%BC%20%EC%95%8C%EB%A0%A4%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20%EA%B3%B5%EA%B0%9C%20%EA%B2%8C%EC%8B%9C%EB%AC%BC%EC%9D%B4%EB%AF%80%EB%A1%9C%20%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%99%80%20%EA%B3%84%EC%A0%95%20%EC%A0%95%EB%B3%B4%EB%8A%94%20%EC%A7%80%EC%9B%8C%20%EC%A3%BC%EC%84%B8%EC%9A%94.%20--%3E)를 누르고 GitHub에 로그인하면 제보 양식이 열립니다. 기기 모델과 문제가 생긴 장소, 직전에 한 행동을 적어 주세요. 제보는 공개되므로 스크린샷에 개인정보가 보이지 않는지 확인해 주세요.
